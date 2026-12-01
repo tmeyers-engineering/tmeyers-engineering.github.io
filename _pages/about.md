@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-author_profile: false
+author_profile: true
 ---
 
 <div class="hero-section">
@@ -27,29 +27,7 @@ View Resume
 
 </div>
 
-<hr>
-
-<h2>Featured Project</h2>
-
-{% assign featured = site.portfolio | where: "featured", true | first %}
-
-<div class="featured-project">
-
-<a href="{{ featured.url | relative_url }}">
-
-<img src="{{ featured.header.teaser | relative_url }}">
-
-<h2>{{ featured.title }}</h2>
-
-<p>{{ featured.excerpt }}</p>
-
-</a>
-
-</div>
-
-<hr>
-
-<h2>Selected Projects</h2>
+<h2>Featured Projects</h2>
 
 <div class="project-grid">
 

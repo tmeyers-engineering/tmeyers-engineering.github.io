@@ -3,7 +3,7 @@ title: "Vehicle Chassis & Suspension Design"
 
 featured: true
 
-excerpt: "From concept and CAD modelling to structural analysis and fabrication."
+excerpt: "Mathematical load modelling, structural optimization, and fabrication of a tubular vehicle chassis."
 
 collection: portfolio
 

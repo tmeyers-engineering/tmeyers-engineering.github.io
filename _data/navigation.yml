@@ -5,8 +5,5 @@ main:
   - title: "Projects"
     url: /projects/
 
-  - title: "Resume"
-    url: /files/Thomas_Meyers_Resume.pdf
-
   - title: "Contact"
     url: /contact/
