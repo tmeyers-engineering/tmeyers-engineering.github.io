@@ -23,14 +23,28 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "Thomas Meyers"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Greater Toronto Area, Ontario, Canada"
-  employer         : "University of Waterloo"
-  uri              : # URL
-  email            : "t2meyers@uwaterloo.ca" 
+author:
+  name: "Thomas Meyers"
+  avatar: "/assets/images/profile.jpg"
+  bio: "Mechanical Engineering Student"
+
+  location: "Waterloo, ON"
+
+  links:
+    - label: "University of Waterloo"
+      icon: "fas fa-graduation-cap"
+
+    - label: "Email"
+      icon: "fas fa-envelope"
+      url: "mailto:t2meyers@uwaterloo.ca"
+
+    - label: "GitHub"
+      icon: "fab fa-github"
+      url: "https://github.com/tmeyers-engineering"
+
+    - label: "LinkedIn"
+      icon: "fab fa-linkedin"
+      url: "https://linkedin.com/in/YOURPROFILE"
 
   # Academic websites
   academia         : # URL
