@@ -37,6 +37,13 @@
     "layout/sidebar"
 ;
 
+.author__avatar img {
+  width: 220px;
+  border-radius: 50%;
+  border: 4px solid #4f46e5;
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+}
+
 .project-grid {
 
   display:grid;
@@ -50,27 +57,15 @@
 }
 
 .project-card {
-
-  border:1px solid #e5e5e5;
-
-  border-radius:12px;
-
-  overflow:hidden;
-
-  background:white;
-
-  box-shadow:
-  0 3px 10px rgba(0,0,0,0.08);
-
-  transition:0.2s;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+    transition: all .3s ease;
 }
 
 .project-card:hover {
-
-  transform:translateY(-3px);
-
-  box-shadow:
-  0 8px 20px rgba(0,0,0,0.12);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.15);
 }
 
 .project-card a {
@@ -95,24 +90,17 @@
 }
 
 .project-tag {
-
-  display:inline-block;
-
-  background:#eef1f4;
-
-  padding:4px 10px;
-
-  margin:4px;
-
-  border-radius:20px;
-
-  font-size:0.8rem;
+    background: #eef2ff;
+    color: #4338ca;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: .85rem;
 }
 
 /* Typography */
 
 body {
-    font-family: "Inter", sans-serif;
+    font-family: 'Inter', sans-serif;
 }
 
 .page__title {
@@ -173,81 +161,6 @@ background: #0f6ba8;
 color: white;
 }
 
-.project-grid {
-
-display: grid;
-
-grid-template-columns:
-repeat(auto-fit,minmax(350px,1fr));
-
-gap: 30px;
-
-margin-top: 20px;
-}
-
-.project-card {
-
-background: white;
-
-border: 1px solid #e5e5e5;
-
-border-radius: 12px;
-
-overflow: hidden;
-
-box-shadow:
-0 4px 12px rgba(0,0,0,.06);
-
-transition: 0.15s;
-}
-
-.project-card:hover {
-
-transform:
-translateY(-4px);
-}
-
-.project-card a {
-
-text-decoration: none;
-
-color: inherit;
-}
-
-.project-image {
-
-width: 100%;
-
-height: 240px;
-
-object-fit: cover;
-}
-
-.project-content {
-
-padding: 18px;
-}
-
-.project-content h3 {
-
-margin-top: 0;
-}
-
-.project-tag {
-
-display: inline-block;
-
-padding: 5px 10px;
-
-background: #eef2f5;
-
-border-radius: 20px;
-
-font-size: .8rem;
-
-margin-right: 5px;
-}
-
 .featured-project {
 
 background: white;
@@ -302,4 +215,27 @@ padding: 20px;
 border: 1px solid #eee;
 
 border-radius: 10px;
+}
+
+.page__content {
+    padding-top: 3rem;
+}
+
+.hero {
+    min-height: 75vh;
+}
+
+a {
+    color: #2563eb;
+}
+
+.btn {
+    background: #2563eb;
+}
+.greedy-nav {
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+.greedy-nav a {
+    font-weight: 500;
 }
