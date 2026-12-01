@@ -25,25 +25,24 @@ author:
   # Biographic information
 author:
   name: "Thomas Meyers"
-  avatar: "/assets/images/profile.jpg"
+  avatar: "/assets/images/profile.png"
   bio: "Mechanical Engineering Student"
-
   location: "Waterloo, ON"
 
   links:
     - label: "University of Waterloo"
-      icon: "fas fa-graduation-cap"
+      icon: "fas fa-fw fa-graduation-cap"
 
     - label: "Email"
-      icon: "fas fa-envelope"
+      icon: "fas fa-fw fa-envelope"
       url: "mailto:t2meyers@uwaterloo.ca"
 
     - label: "GitHub"
-      icon: "fab fa-github"
+      icon: "fab fa-fw fa-github"
       url: "https://github.com/tmeyers-engineering"
 
     - label: "LinkedIn"
-      icon: "fab fa-linkedin"
+      icon: "fab fa-fw fa-linkedin"
       url: "https://linkedin.com/in/YOURPROFILE"
 
   # Academic websites
