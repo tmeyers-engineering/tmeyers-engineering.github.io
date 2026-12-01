@@ -1,28 +1,42 @@
 <div class="project-card">
 
-  <a href="{{ post.url | relative_url }}">
+<a href="{{ post.url | relative_url }}">
 
-    <img
-      src="{{ post.header.teaser | relative_url }}"
-      alt="{{ post.title }}"
-      class="project-image">
+<img
+src="{{ post.header.teaser | relative_url }}"
+alt="{{ post.title }}"
+class="project-image">
 
-    <div class="project-content">
+<div class="project-content">
 
-      <h3>{{ post.title }}</h3>
+<h3>
 
-      <p>{{ post.excerpt }}</p>
+{{ post.title }}
 
-      <div class="project-tags">
-        {% for skill in post.skills %}
-          <span class="project-tag">
-            {{ skill }}
-          </span>
-        {% endfor %}
-      </div>
+</h3>
 
-    </div>
+<p>
 
-  </a>
+{{ post.excerpt }}
+
+</p>
+
+<div class="project-tags">
+
+{% for skill in post.skills %}
+
+<span class="project-tag">
+
+{{ skill }}
+
+</span>
+
+{% endfor %}
+
+</div>
+
+</div>
+
+</a>
 
 </div>

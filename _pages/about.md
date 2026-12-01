@@ -1,61 +1,108 @@
 ---
 permalink: /
-title: "Thomas Meyers"
-author_profile: true
+title: ""
+author_profile: false
 ---
 
-# Engineering Through Design and Fabrication
+<div class="hero-section">
+
+<h1>
+Engineering through design and fabrication
+</h1>
+
+<p class="hero-text">
 
 I'm Thomas Meyers, a Mechanical Engineering student at the University of Waterloo.
 
-My interests include:
+I enjoy turning engineering analysis into practical, hands-on projects through CAD, simulation, manufacturing, and testing.
 
-- Mechanical Design
-- Finite Element Analysis
-- Vehicle Dynamics
-- Manufacturing
-- Robotics
+</p>
 
-[View Resume](/files/Thomas_Meyers_Resume.pdf)
+<a class="resume-button"
+href="/files/Thomas_Meyers_Resume.pdf">
 
----
+View Resume
 
-# Featured Projects
+</a>
+
+</div>
+
+<hr>
+
+<h2>Featured Project</h2>
+
+{% assign featured = site.portfolio | where: "featured", true | first %}
+
+<div class="featured-project">
+
+<a href="{{ featured.url | relative_url }}">
+
+<img src="{{ featured.header.teaser | relative_url }}">
+
+<h2>{{ featured.title }}</h2>
+
+<p>{{ featured.excerpt }}</p>
+
+</a>
+
+</div>
+
+<hr>
+
+<h2>Selected Projects</h2>
 
 <div class="project-grid">
 
-{% assign featured = site.portfolio %}
+{% assign projects = site.portfolio %}
 
-{% for post in featured %}
+{% for post in projects %}
+
+{% unless post.featured %}
 
 {% include project-card.html %}
+
+{% endunless %}
 
 {% endfor %}
 
 </div>
 
----
+<hr>
 
-# Technical Skills
+<h2>Design. Analyse. Build.</h2>
 
-### CAD
+<div class="skills-grid">
 
-- SolidWorks
-- AutoCAD
+<div class="skill-block">
 
-### Analysis
+<h3>CAD & Design</h3>
 
-- ANSYS
-- NASTRAN
-- MATLAB
+SOLIDWORKS • Inventor • AutoCAD • GD&T
 
-### Manufacturing
+</div>
 
-- Welding
-- Assembly
-- GD&T
+<div class="skill-block">
 
-### Programming
+<h3>Simulation</h3>
 
-- MATLAB
-- Python
+ANSYS • MATLAB • Simulink • FEA
+
+</div>
+
+<div class="skill-block">
+
+<h3>Manufacturing</h3>
+
+Welding • CNC • PCB Assembly
+
+</div>
+
+<div class="skill-block">
+
+<h3>Programming</h3>
+
+MATLAB • Python • C++
+
+</div>
+
+</div>
